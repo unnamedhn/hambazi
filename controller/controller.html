@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#0c4a6e">
   <title>همبازی - کنترلر</title>
-  <script type="module" crossorigin src="/hambazi/assets/controller-BOUf4rR3.js"></script>
+  <script type="module" crossorigin src="/hambazi/assets/controller-BDo_UGmT.js"></script>
   <link rel="modulepreload" crossorigin href="/hambazi/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-DkdgMKOS.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-Ay3xQJoI.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-DSLFGxmw.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-BRsLM60o.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-DiF0ODwB.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-oXNbiJR_.js">
   <link rel="modulepreload" crossorigin href="/hambazi/assets/motion-DojXN92N.js">
-  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-BOhy0IJY.css">
+  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-pIyVEwqi.css">
 </head>
 <body class="controller-body">
   <div id="controller-connection-status" class="hb-connection-status hidden" role="status" aria-live="polite">
@@ -33,7 +33,7 @@
           <span>HB</span>
           <div>
             <h1 data-polish-copy="CONTROLLER_JOIN_TITLE">ورود به بازی</h1>
-            <p data-polish-copy="CONTROLLER_JOIN_SUBTITLE">کد اتاق، اسم، و آواتارت را انتخاب کن.</p>
+            <p data-polish-copy="CONTROLLER_JOIN_SUBTITLE">کد اتاق رو بزن، بعد اسم و شکلکت رو انتخاب کن.</p>
           </div>
         </div>
 
@@ -46,13 +46,13 @@
         </div>
 
         <div>
-          <label class="hb-entry-label" for="player-name-input" data-polish-copy="CONTROLLER_PLAYER_NAME">اسم شما</label>
+          <label class="hb-entry-label" for="player-name-input" data-polish-copy="CONTROLLER_PLAYER_NAME">اسم تو</label>
           <input type="text" id="player-name-input" class="input" placeholder="مثلاً: علی" maxlength="20">
         </div>
 
         <div>
-          <label class="hb-entry-label" data-polish-copy="CONTROLLER_AVATAR">آواتار</label>
-          <div id="avatar-picker" class="avatar-picker" role="radiogroup" aria-label="انتخاب آواتار"></div>
+          <label class="hb-entry-label" data-polish-copy="CONTROLLER_AVATAR">شکلک بازیکن</label>
+          <div id="avatar-picker" class="avatar-picker" role="radiogroup" aria-label="انتخاب شکلک بازیکن"></div>
         </div>
 
         <button id="join-btn" class="hb-primary-button w-full" data-polish-copy="CONTROLLER_JOIN_BUTTON">
@@ -72,40 +72,38 @@
         <p id="controller-lobby-status" class="hb-lobby-status">منتظر آماده شدن گروه...</p>
 
         <div class="hb-lobby-teach" id="controller-general-teach">
-          <p>نوبتت که شد، تاس بنداز و یک بازی انتخاب کن. توی بازی‌ها امتیاز بگیر تا جلو بری. هرکس زودتر به تخت برسد، پادشاه است.</p>
-          <div class="hb-attention-legend" aria-label="راهنمای توجه">
-            <span>گوشی: انتخاب خصوصی</span><span>تلویزیون: نتیجهٔ مشترک</span><span>جمع: واکنش و اجرا</span>
-          </div>
-          <button id="controller-teach-seen" type="button" class="hb-secondary-button">فهمیدم / بلدم</button>
+          <p>نوبتت که شد، با گوشی تاس بنداز و یه بازی انتخاب کن. روش بازی همون موقع گفته می‌شه.</p>
+          <div class="hb-attention-legend" aria-label="راهنمای توجه">انتخاب‌ها با گوشی؛ نتیجه روی صفحهٔ اصلی</div>
+          <button id="controller-teach-seen" type="button" class="hb-secondary-button">باشه</button>
         </div>
         <button id="controller-teach-open" type="button" class="hb-link-button hidden">راهنمای کوتاه</button>
 
         <fieldset class="hb-comfort-choice">
-          <legend>محتوای راحت برای من</legend>
-          <button type="button" data-comfort-level="warm" aria-pressed="true">گرم و عمومی</button>
-          <button type="button" data-comfort-level="personal" aria-pressed="false">کمی شخصی</button>
+          <legend>با چه جور سؤال‌هایی راحت‌تری؟</legend>
+          <button type="button" data-comfort-level="warm" aria-pressed="true">عمومی و سبک</button>
+          <button type="button" data-comfort-level="personal" aria-pressed="false">کمی شخصی‌تر</button>
         </fieldset>
-        <label class="hb-safety-confirm"><input id="controller-safety-confirm" type="checkbox"> این سطح برای من مناسب است و می‌دانم هر سؤال را می‌توانم رد کنم.</label>
+        <label class="hb-safety-confirm"><input id="controller-safety-confirm" type="checkbox"> با این مدل سؤال‌ها راحتم؛ هر سؤالی رو بخوام رد می‌کنم.</label>
         <button id="controller-ready-button" type="button" class="hb-primary-button w-full">آماده‌ام</button>
         <fieldset id="recall-consent-controls" class="hidden hb-comfort-choice">
-          <legend>یادآوری اختیاری همین جلسه</legend>
-          <label class="hb-input-meta" style="display:flex;gap:8px;align-items:start"><input id="recall-opt-in" type="checkbox"><span>اجازه می‌دهم جواب‌های علنی من و اتفاق‌های علنی مربوط به من، فقط همین جلسه در بازی یادآوری پرسیده شوند. خاموش بودن مانع بازی نیست؛ بعداً می‌توانم خصوصی لغوش کنم.</span></label>
-          <button id="recall-consent-save" type="button" class="hb-secondary-button">ثبت انتخاب خصوصی</button>
+          <legend>یادآوری در همین بازی</legend>
+          <label class="hb-input-meta" style="display:flex;gap:8px;align-items:start"><input id="recall-opt-in" type="checkbox"><span>اجازه می‌دم جواب‌ها و اتفاق‌های علنی مربوط به من، فقط تو همین بازی دوباره مطرح بشن. اختیاریه؛ هر وقت بخوام خاموشش می‌کنم.</span></label>
+          <button id="recall-consent-save" type="button" class="hb-secondary-button">ذخیره</button>
           <p id="recall-consent-status" role="status">اختیاری و در آغاز خاموش است.</p>
         </fieldset>
         <fieldset id="mission-consent-controls" class="hidden hb-comfort-choice">
           <legend>مأموریت اختیاری — جدا از آمادگی برای بازی</legend>
-          <p>ممکن است دعوت دوستانهٔ کوچکی بین دورها ببینی. رأی تو خصوصی است؛ هر مخالفتی این لایه را برای همین جلسه خاموش می‌کند. بازی اصلی ادامه دارد.</p>
-          <label><input id="mission-task-opt-in" type="checkbox"> اگر جمع موافق بود، برای خودم کارت اختیاری می‌خواهم.</label>
-          <button type="button" data-mission-consent="yes">با وجود این لایه موافقم</button>
-          <button type="button" data-mission-consent="no">این لایه را نمی‌خواهم</button>
+          <p>شاید بین بازی‌ها یه مأموریت کوتاه ببینی. رأی تو خصوصیه؛ اگه حتی یه نفر نخواهد، مأموریت‌ها خاموش می‌شن و بازی ادامه پیدا می‌کنه.</p>
+          <label><input id="mission-task-opt-in" type="checkbox"> اگه بقیه هم موافق باشن، مأموریت انجام می‌دم.</label>
+          <button type="button" data-mission-consent="yes">مأموریت‌ها باشه</button>
+          <button type="button" data-mission-consent="no">مأموریت نمی‌خوام</button>
           <p id="mission-consent-status" role="status"></p>
         </fieldset>
         <p id="controller-ready-status" class="hb-lobby-start-hint">هنوز آماده نیستی</p>
 
         <div id="controller-lobby-owner-controls" class="hb-lobby-owner-controls hidden">
-          <div class="hb-lobby-mode-label">حالت محتوا</div>
-          <div class="hb-lobby-mode-options" role="group" aria-label="حالت محتوا">
+          <div class="hb-lobby-mode-label">حال‌وهوای بازی</div>
+          <div class="hb-lobby-mode-options" role="group" aria-label="حال‌وهوای بازی">
             <button type="button" data-lobby-mode="family">خانوادگی</button>
             <button type="button" data-lobby-mode="friends">دوستانه</button>
             <button type="button" data-lobby-mode="wild">بی‌پرده</button>
@@ -126,9 +124,9 @@
 
     <!-- Game: Waiting for Subject -->
     <div id="waiting-subject" class="hidden flex-1 flex flex-col items-center justify-center p-6">
-      <p class="text-xl text-gray-300 mb-2">منتظر</p>
+      <p class="text-xl text-gray-300 mb-2">نوبت</p>
       <p class="text-2xl font-bold text-primary-400" id="subject-name-wait"></p>
-      <p class="text-gray-400 mt-2">که جوابش رو بده...</p>
+      <p class="text-gray-400 mt-2">منتظریم جواب بده.</p>
 
       <div class="mt-8 controller-wait-mark" aria-hidden="true"></div>
     </div>
@@ -136,7 +134,7 @@
     <!-- Game: Subject Answering -->
     <div id="subject-answer" class="hidden flex-1 flex flex-col p-4">
       <div class="text-center mb-6">
-        <p class="text-primary-400 text-lg">نوبت شماست!</p>
+        <p class="text-primary-400 text-lg">نوبت توئه</p>
         <p class="text-gray-400">جواب خودت رو انتخاب کن</p>
       </div>
 
@@ -150,7 +148,7 @@
     <!-- Game: Guessing -->
     <div id="guessing" class="hidden flex-1 flex flex-col p-4 overflow-hidden">
       <div id="knowme-guess-header" class="text-center mb-6 flex-shrink-0">
-        <p class="text-lg">حدس بزنید</p>
+        <p class="text-lg">حدس بزن</p>
         <p class="text-xl font-bold text-primary-400" id="guess-subject-name"></p>
         <p class="text-gray-400">چی انتخاب کرده؟</p>
       </div>
@@ -167,8 +165,8 @@
       <div class="w-20 h-20 rounded-full bg-green-500 flex items-center justify-center text-4xl mb-4">
         ثبت شد
       </div>
-      <p class="text-xl font-bold">جواب شما ثبت شد!</p>
-      <p class="text-gray-400 mt-2">منتظر بقیه...</p>
+        <p class="text-xl font-bold">جوابت ثبت شد</p>
+      <p class="text-gray-400 mt-2">منتظر بقیه بمون.</p>
     </div>
 
     <!-- Game: Reveal Result -->
@@ -198,16 +196,11 @@
     <!-- Board Game Controller -->
     <div id="board-controller" class="hidden flex-1 min-h-0 flex flex-col overflow-hidden">
       <!-- Concept-aligned phone app bar -->
-      <div class="board-status-panel flex-shrink-0">
+      <div class="board-status-panel board-controller-topbar flex-shrink-0">
         <div id="board-status-text" class="board-cue">منتظر...</div>
       </div>
 
       <div id="board-controller-stage" class="hb-controller-stage">
-        <button id="board-help-button" type="button" class="board-help-button hidden" aria-expanded="false">راهنمای بازی</button>
-        <div id="board-help-panel" class="board-help-panel hidden" role="dialog" aria-label="راهنمای بازی">
-          <button id="board-help-close" type="button" aria-label="بستن راهنما">×</button>
-          <div id="board-help-content"></div>
-        </div>
         <!-- Waiting Screen -->
         <div id="board-waiting" class="flex-1 min-h-0 flex items-center justify-center overflow-hidden">
           <div class="board-action-card">
@@ -250,6 +243,13 @@
 
       <!-- Personal footer -->
       <div class="board-personal-footer flex-shrink-0">
+        <div class="board-help-dock">
+          <button id="board-help-button" type="button" class="board-help-button hb-utility-button hidden" aria-label="راهنمای بازی" aria-controls="board-help-panel" aria-expanded="false">راهنما</button>
+          <div id="board-help-panel" class="board-help-panel hidden" role="region" aria-label="راهنمای بازی" tabindex="-1">
+            <button id="board-help-close" type="button" aria-label="بستن راهنما">×</button>
+            <div id="board-help-content"></div>
+          </div>
+        </div>
         <div class="board-personal-row">
           <div id="board-player-position" class="board-position-chip">خانه: ۰ / ۳۰</div>
           <div class="board-controller-utilities" aria-label="تنظیمات دسترس‌پذیری">
@@ -268,7 +268,7 @@
     <div id="error" class="hidden hb-system-status flex-1 flex flex-col items-center justify-center p-6">
       <div class="hb-system-status-content">
         <p class="text-red-500 text-xl mb-4" id="error-message">خطا</p>
-        <button onclick="location.reload()" class="btn-primary">دوباره تلاش کنید</button>
+        <button onclick="location.reload()" class="btn-primary">دوباره تلاش کن</button>
       </div>
     </div>
   </div>
