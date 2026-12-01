@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#0c4a6e">
   <title>همبازی - کنترلر</title>
-  <script type="module" crossorigin src="/hambazi/assets/controller-Cde0FQgs.js"></script>
+  <script type="module" crossorigin src="/hambazi/assets/controller-DjW-xvSa.js"></script>
   <link rel="modulepreload" crossorigin href="/hambazi/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-BqSYAqOl.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-Bl24Ws4v.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-BLHYavZp.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-B1xltA94.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-BRkC72w8.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-dDgXbvTw.js">
   <link rel="modulepreload" crossorigin href="/hambazi/assets/motion-DojXN92N.js">
-  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-pIyVEwqi.css">
+  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-BqVuWVX_.css">
 </head>
 <body class="controller-body">
   <div id="controller-connection-status" class="hb-connection-status hidden" role="status" aria-live="polite">
@@ -78,19 +78,16 @@
         </div>
         <button id="controller-teach-open" type="button" class="hb-link-button hidden">راهنمای کوتاه</button>
 
-        <fieldset class="hb-comfort-choice">
-          <legend>با چه جور سؤال‌هایی راحت‌تری؟</legend>
-          <button type="button" data-comfort-level="warm" aria-pressed="true">عمومی و سبک</button>
-          <button type="button" data-comfort-level="personal" aria-pressed="false">کمی شخصی‌تر</button>
-        </fieldset>
-        <label class="hb-safety-confirm"><input id="controller-safety-confirm" type="checkbox"> با این مدل سؤال‌ها راحتم؛ هر سؤالی رو بخوام رد می‌کنم.</label>
         <button id="controller-ready-button" type="button" class="hb-primary-button w-full">آماده‌ام</button>
-        <fieldset id="recall-consent-controls" class="hidden hb-comfort-choice">
+        <details id="recall-consent-details" class="hidden hb-lobby-recall-details">
+          <summary>یادآوری از جواب‌هایم در همین بازی (اختیاری)</summary>
+          <fieldset id="recall-consent-controls" class="hb-comfort-choice">
           <legend>یادآوری در همین بازی</legend>
           <label class="hb-input-meta" style="display:flex;gap:8px;align-items:start"><input id="recall-opt-in" type="checkbox"><span>اجازه می‌دم جواب‌ها و اتفاق‌های علنی مربوط به من، فقط تو همین بازی دوباره مطرح بشن. اختیاریه؛ هر وقت بخوام خاموشش می‌کنم.</span></label>
           <button id="recall-consent-save" type="button" class="hb-secondary-button">ذخیره</button>
           <p id="recall-consent-status" role="status">اختیاری و در آغاز خاموش است.</p>
-        </fieldset>
+          </fieldset>
+        </details>
         <fieldset id="mission-consent-controls" class="hidden hb-comfort-choice">
           <legend>مأموریت اختیاری — جدا از آمادگی برای بازی</legend>
           <p>شاید بین بازی‌ها یه مأموریت کوتاه ببینی. رأی تو خصوصیه؛ اگه حتی یه نفر نخواهد، مأموریت‌ها خاموش می‌شن و بازی ادامه پیدا می‌کنه.</p>
@@ -255,7 +252,7 @@
           <div class="board-controller-utilities" aria-label="تنظیمات دسترس‌پذیری">
             <button id="controller-game-sound-toggle" type="button" class="hb-utility-button hb-sound-toggle">صدا روشن</button>
             <button id="mission-drawer-button" type="button" class="hb-utility-button" hidden>مأموریت اختیاری</button>
-            <button id="reuse-revoke-button" type="button" class="hb-utility-button" hidden>لغو یادآوری جواب‌هایم</button>
+            <button id="reuse-revoke-button" type="button" class="hb-utility-button" hidden>دیگه جواب‌هام یادآوری نشه</button>
             <button id="hook-safety-button" type="button" class="hb-utility-button" aria-controls="hook-safety-drawer" aria-expanded="false" hidden>رد امن این نوبت</button>
           </div>
         </div>
