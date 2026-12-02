@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
   <meta name="theme-color" content="#0c4a6e">
   <title>همبازی - کنترلر</title>
-  <script type="module" crossorigin src="/hambazi/assets/controller-DjW-xvSa.js"></script>
+  <script type="module" crossorigin src="/hambazi/assets/controller-B6i_cQFW.js"></script>
   <link rel="modulepreload" crossorigin href="/hambazi/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-B1xltA94.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-BRkC72w8.js">
-  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-dDgXbvTw.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/theme-registry-BnvRXROz.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/utils-CIM__PIM.js">
+  <link rel="modulepreload" crossorigin href="/hambazi/assets/royal-runtime-BT91SEWw.js">
   <link rel="modulepreload" crossorigin href="/hambazi/assets/motion-DojXN92N.js">
-  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-BqVuWVX_.css">
+  <link rel="stylesheet" crossorigin href="/hambazi/assets/theme-registry-BHe1kECJ.css">
 </head>
 <body class="controller-body">
   <div id="controller-connection-status" class="hb-connection-status hidden" role="status" aria-live="polite">
@@ -70,6 +70,7 @@
         <div class="player-avatar hb-lobby-avatar" id="my-avatar"></div>
         <p class="hb-lobby-name" id="my-name"></p>
         <p id="controller-lobby-status" class="hb-lobby-status">منتظر آماده شدن گروه...</p>
+        <p id="controller-lobby-mode-description" class="hb-lobby-start-hint" aria-live="polite"></p>
 
         <div class="hb-lobby-teach" id="controller-general-teach">
           <p>نوبتت که شد، با گوشی تاس بنداز و یه بازی انتخاب کن. روش بازی همون موقع گفته می‌شه.</p>
@@ -103,7 +104,6 @@
           <div class="hb-lobby-mode-options" role="group" aria-label="حال‌وهوای بازی">
             <button type="button" data-lobby-mode="family">خانوادگی</button>
             <button type="button" data-lobby-mode="friends">دوستانه</button>
-            <button type="button" data-lobby-mode="wild">بی‌پرده</button>
           </div>
           <p id="controller-start-hint" class="hb-lobby-start-hint">حداقل ۲ بازیکن لازم است</p>
           <button id="controller-start-button" type="button" class="hb-primary-button w-full" disabled>
@@ -231,10 +231,11 @@
           <p id="board-challenge-result-detail" class="text-xl text-primary-400"></p>
         </div>
 
-        <div id="board-attention-overlay" class="board-attention-overlay hidden" role="status" aria-live="polite">
+        <div id="board-attention-overlay" class="board-attention-overlay hidden" role="group" aria-label="راهنمای توجه">
           <span id="board-attention-icon" class="board-attention-icon"></span>
           <strong id="board-attention-label">تلویزیون</strong>
           <p id="board-attention-detail">الان به تلویزیون نگاه کن</p>
+          <button id="board-wim-skip" class="hb-secondary-button board-wim-overlay-skip hidden" type="button">رد کردن سؤال</button>
         </div>
       </div>
 
